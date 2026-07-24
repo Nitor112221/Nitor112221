@@ -5,9 +5,10 @@
 
 ---
 
-## 🧑‍💻 Обо мне
+## 🧑 Обо мне
 
-Backend-разработчик. Люблю учиться и узнавать новое. Абитуриент программной инженерии в HSE.
+### Backend-разработчик. Люблю учиться и узнавать новое. Абитуриент программной инженерии в HSE.
+
 ---
 
 ## 📌 Сейчас я…
@@ -45,37 +46,48 @@ Backend-разработчик. Люблю учиться и узнавать н
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
 
-### **Изучаю:**
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
 ### **Инструменты и прочее**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Testing](https://img.shields.io/badge/Testing-25A162?style=for-the-badge&logo=testing-library&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ---
 
 ## 📂 Проекты
 
-| Название                                                                                              | Описание                                                                                                        | Технологии                                               |
-|-------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|
-| [**clash_of_code**](https://github.com/Nitor112221/clash_of_code)                                     | Платформа для соревнований по программированию.                                                                 | Python, Django, Docker, Redis, PostgreSQL, Celery |
-| [**chess**](https://github.com/Nitor112221/chess)                                                     | Шахматный движок на Java: Основные правила (рокировка, взятие на проходе, превращение, шах/мат), CLI-интерфейс. | Java                                                     |
-| [**game_of_life**](https://github.com/Nitor112221/game_of_life)                                       | «Игра Жизнь» Конвея в **одной строке** Python. Шуточный эксперимент                                             | Python                                                   |
-| [**type_with_paronims**](https://github.com/Nitor112221/type_with_paronims)                           | Форк проекта [type](https://github.com/eledays/type) для подготовки к ЕГЭ по русскому языку                     | HTML, CSS, JavaScript, Python (Flask)                    |
-| [**codeforces-mashups-configurator**](https://github.com/Nitor112221/Codeforces-mashups-configurater) | Программа для генерации мешапов на сайте Codeforces по набору фильтров                                          | Java, Maven, JUnit, H2                                   |
-| [**И другие**](https://github.com/Nitor112221?tab=repositories)                                       | Остальные проекты вы можете посмотреть по ссылке                                                                |                                                          |
+| Название                                                                                              | Описание                                                                                                                                            | Технологии                                        |
+|-------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|
+| [**clash_of_code**](https://github.com/Nitor112221/clash_of_code)                                     | Платформа для соревнований по программированию.                                                                                                     | Python, Django, Docker, Redis, PostgreSQL, Celery |
+| [**chess**](https://github.com/Nitor112221/chess)                                                     | Шахматный движок на Java: Основные правила (рокировка, взятие на проходе, превращение, шах/мат), CLI-интерфейс.                                     | Java                                              |
+| [**game_of_life**](https://github.com/Nitor112221/game_of_life)                                       | «Игра Жизнь» Конвея в **одной строке** Python. Шуточный эксперимент                                                                                 | Python                                            |
+| [**type_with_paronims**](https://github.com/Nitor112221/type_with_paronims)                           | Форк проекта [type](https://github.com/eledays/type) для подготовки к ЕГЭ по русскому языку                                                         | HTML, CSS, JavaScript, Python (Flask)             |
+| [**codeforces-mashups-configurator**](https://github.com/Nitor112221/Codeforces-mashups-configurater) | Программа для генерации мешапов на сайте Codeforces по набору фильтров                                                                              | Java, Maven, JUnit, H2                            |
+| [**guess_person_bot**](https://github.com/Nitor112221/guess_person_bot)                               | Телеграмм бот для игры "Угадай кто" с LLM. Разработан в рамках образовательной программы "Алгоритмы и анализ данных" образовательного центра сириус | Python, python-telegram-bot, openai               |
+| [**И другие**](https://github.com/Nitor112221?tab=repositories)                                       | Полный список вы можете посмотреть по ссылке                                                                                                        |                                                   |
 
 ---
 
 ## 📊 Статистика
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Nitor112221&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nitor112221&show_icons=true&theme=radical&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=Nitor112221&theme=radical)](https://git.io/streak-stats)
+
+---
+
+## 📚 Источники знаний 
+
+| Название                                        | Источник                  | Статус             |
+|-------------------------------------------------|---------------------------|--------------------|
+| Основы программирование на языке Python         | Яндекс лицей              | окончен с отличием |
+| Основы промышленного программирования           | Яндекс лицей              | окончен с отличием |
+| Специализация по машинному обучению             | Яндекс лицей              | окончен с отличием |
+| Специализация «Веб разработка на Django»        | Яндекс лицей              | окончен с отличием |
+| Специализация по анализу данных                 | Яндекс лицей              | окончен с отличием |
+| Программа «Алгоритмы и анализ данных»           | Сириус                    | окончен            |
+| Параллель B' курса алгоритмы и структуры данных | Яндекс кружок             | окончен с отличием |
+| «Чистый код» Роберт Мартин                      | книга                     | прочитана          |
+| «Путеводитель по базам данных» Владимир Комаров | книга                     | прочитана          |
+| Samsung Android Bootcamp 2026                   | Samsung Innovation Campus | окончен            |
 
 ---
 
@@ -89,7 +101,8 @@ Backend-разработчик. Люблю учиться и узнавать н
 - Участник образовательной программы **Алгоритмы и анализ данных** в образовательном центре Сириус. (Проектная смена посвящённая искусственному интеллекту и алгоритмам)
 - Участник и призёр множества других хакатонов и олимпиад поменьше.
 
-### Спортивные достижения (в частности спортивное программирование)
+### 🥇 Спортивные достижения (в частности спортивное программирование)
+
 - Призёр **регионального этапа ВСоШ по информатики (ROI) 2024/2025/2026**
 - Второе место на олимпиаде **OrenTech**
 - Призёр олимпиады **Росатом по информатике 2025/2026**
@@ -100,12 +113,14 @@ Backend-разработчик. Люблю учиться и узнавать н
 
 ## 📝 Планы на ближайшее время
 
-
+- Освоить программную инженерию в HSE
+- Реализовать свой движок для баз данных
 
 ---
 
-> ✨ *«Код — это поэзия, которую понимает машина.»*  
-> — Ада Ловлейс (почти)
+> ✨ *«Известная неисправность лучше неизвестной, а потому
+опасайся «исправных» машин.»*  
+> — Павел Иевлев, УАЗДао 2:28
 
 ---
 
